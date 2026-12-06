@@ -1,0 +1,1 @@
+None of this even runs until Monday's 6am cron, so it's not a Friday deploy. It's a Monday deploy with a two-day head start.
